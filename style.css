@@ -1,0 +1,112 @@
+.body{
+ }
+.section1{
+    background: #1F2937;
+    color: white;
+    padding: 20px 150px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.header{
+    font-weight: 900;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+.p11s{
+    display: flex;
+    justify-content: space-between;
+}
+.links{
+    display: flex;
+    gap: 20px;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.heading{
+    color: #F9FAF8;
+    font-weight: 900;
+    font-size: 46px;
+}
+.p12s{
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    background: rgb(83, 118, 243);
+    color: white;
+    border-radius: 5px;
+    margin: 8px;
+    margin-left: 0;
+}
+.placeholder{
+    padding: 100px 200px;
+    background: #a5add1b3;
+}
+.headm{
+    /* font-style: ; */
+    margin: 40px 0;
+    font-size: 28px;
+    font-weight: 900 ;
+    text-align: center;
+}
+.cho{
+    padding: 3px;
+    color: gray;
+    text-align: center;
+}
+.chuut{
+    min-width: 40px;
+    min-height: 100px;
+    border-radius: 12px;
+    border: 3px solid rgb(72, 141, 251);
+}
+.lund{
+
+    display: flex;
+    padding: 0 300px;
+    gap: 50px;
+}
+.section2{
+padding-bottom: 40px;
+}
+.section3{
+    background: rgb(229, 228, 228);
+    padding: 100px 300px;
+}
+.quote{
+    font-size: 32px;
+    font-style: italic;
+}
+.xx{
+    margin-top: 19px;
+    font-size: 23px;
+    font-weight: 900;
+    text-align: end;
+}
+.section4{
+    color: white;
+    padding: 80px 350px;
+}
+.p41{
+    padding: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+    background: #4881e4;
+    border-radius: 16px;
+}
+.lok{
+    font-size: 20px;
+    font-weight: 900;
+}
+.sign{
+    border:1px solid white ;
+    padding: 0 16px;
+}
+.section5{
+    padding: 25px;
+    color: rgb(191, 189, 189);
+    text-align: center;
+    background: #000;
+}
